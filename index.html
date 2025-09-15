@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currency Convertor App | Yassin Amr</title>
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="vh-100">
+    <div class="main d-flex flex-column gap-5">
+      <div
+        class="nav bg-black d-flex p-3 justify-content-around align-items-center"
+      >
+        <img class="rounded" src="images/nav-banner.png" width="7.5%" />
+        <h1 class="text-warning fw-bold fs-4">Currency-Converter</h1>
+      </div>
+      <div class="currency-convertor container p-5 w-50">
+        <div class="header">
+          <h4>Amount</h4>
+          <div class="input d-flex">
+            <input
+              type="text"
+              placeholder="1 By Default"
+              class="curreny-amount text-primary pe-4 ps-4 fw-bold w-100 border-0 bg-transparent"
+            />
+            <i class="fa-solid fa-arrow-right-arrow-left text-primary fs-2"></i>
+          </div>
+        </div>
+        <div
+          class="From-Currency w-100 d-flex justify-content-center mt-4 fw-bold text-light align-items-center position-relative"
+        >
+          <img
+            class="flag-img flag-from me-2 bg-transparent position-absolute border-0"
+            src="https://flagsapi.com/AE/shiny/32.png"
+          />
+          <select
+            class="bg-black text-light p-2 ps-5 w-75 from select-from"
+          ></select>
+        </div>
+        <div
+          class="To-Currency w-100 d-flex justify-content-center mt-4 fw-bold text-light align-items-center position-relative"
+        >
+          <img
+            class="flag-img flag-to me-2 bg-transparent position-absolute border-0"
+            src="https://flagsapi.com/AE/shiny/32.png"
+          />
+          <select class="bg-black text-light p-2 ps-5 w-75 select-to"></select>
+        </div>
+        <div class="Convert d-flex justify-content-center mt-4">
+          <button class="btn btn-dark w-75 convert-button">Convert</button>
+        </div>
+        <div
+          class="Result flex-wrap d-flex justify-content-center mt-4 fw-bold text-light fs-2"
+        >
+          <p>1 AED = 1 AED</p>
+        </div>
+      </div>
+    </div>
+    <script src="js/bootstrap.bundle.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

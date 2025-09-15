@@ -1,0 +1,45 @@
+* {
+  margin: 0rem;
+  padding: 0rem;
+  box-sizing: border-box;
+  font-family: cursive;
+}
+body {
+  background: linear-gradient(to right, black, 80%, #959ca2);
+}
+
+.nav img {
+  transition: 0.5s;
+  cursor: pointer;
+}
+.nav img:hover {
+  transform: scale(0.8);
+}
+.currency-convertor {
+  background: linear-gradient(170deg, black, teal);
+}
+
+.header input {
+  border-bottom: 2px solid royalblue !important;
+}
+i {
+  cursor: pointer;
+}
+.flag-img {
+  vertical-align: middle;
+  border-radius: 4px;
+  border: 1px solid #333;
+  background: #fff;
+}
+select {
+  padding-left: 10px;
+}
+select option {
+  padding-left: 10px;
+  background: none;
+}
+
+.From-Currency img,
+.To-Currency img {
+  left: 122px;
+}
